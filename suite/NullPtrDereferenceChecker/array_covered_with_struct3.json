@@ -1,0 +1,7 @@
+{
+  "description": "Dereferencing of \"c\" which can be null",
+  "kind": "NULL.DEREF",
+  "positive": true,
+  "line": 11,
+  "pos": 13
+}

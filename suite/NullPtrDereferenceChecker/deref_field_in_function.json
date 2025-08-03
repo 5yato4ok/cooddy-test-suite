@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"a->m_f\" which can be null",
+  "line": 8,
+  "pos": 13,
+  "positive": true
+}

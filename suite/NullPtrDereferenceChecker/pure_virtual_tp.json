@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"s->getA()\" which can be null",
+  "line": 12,
+  "pos": 5,
+  "positive": true
+}

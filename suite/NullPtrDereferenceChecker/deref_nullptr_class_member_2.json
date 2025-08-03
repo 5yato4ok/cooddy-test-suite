@@ -1,0 +1,8 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"foo.myVar\" which can be null",
+  "line": 16,
+  "pos": 13,
+  "positive": true,
+  "compiler_flags": "-std=gnu++17"
+}

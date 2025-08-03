@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"dataBuffInfo->dataBuff\" which can be null",
+  "line": 42,
+  "pos": 34,
+  "positive": true
+}

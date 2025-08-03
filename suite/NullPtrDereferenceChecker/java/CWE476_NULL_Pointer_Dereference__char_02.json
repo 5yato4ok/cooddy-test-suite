@@ -1,0 +1,8 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"data\" which can be null",
+  "positive": true,
+  "line": 11,
+  "pos": 20,
+  "testcase_goal": "pass NULL to function that uses it without any checks"
+}

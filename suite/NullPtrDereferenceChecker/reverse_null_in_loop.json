@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"node\" which can be null",
+  "positive": true,
+  "line": 24,
+  "pos": 36
+}

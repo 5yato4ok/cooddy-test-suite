@@ -1,0 +1,16 @@
+{
+  "kind": "MEM.BUF.INDEX.BOUNDS",
+  "description": "{*}",
+  "problems": [
+    {
+      "line": 18,
+      "pos": 5
+    },
+    {
+      "line": 21,
+      "pos": 5
+    }
+  ],
+  "positive": true,
+  "taint_options": "none"
+}

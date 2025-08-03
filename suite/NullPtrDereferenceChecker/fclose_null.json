@@ -1,0 +1,8 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"pFile\" which can be null",
+  "positive": true,
+  "line": 5,
+  "pos": 12,
+  "sink_function": "fclose"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"pointer\" which can be null",
+  "line": 12,
+  "pos": 6,
+  "positive": true
+}

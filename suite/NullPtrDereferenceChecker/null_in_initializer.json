@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"foo.field1\" which can be null",
+  "line": 12,
+  "pos": 14,
+  "positive": true
+}

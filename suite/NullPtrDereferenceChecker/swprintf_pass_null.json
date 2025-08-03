@@ -1,0 +1,8 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"buffer\" which can be null",
+  "positive": true,
+  "line": 8,
+  "pos": 24,
+  "sink_function": "swprintf"
+}

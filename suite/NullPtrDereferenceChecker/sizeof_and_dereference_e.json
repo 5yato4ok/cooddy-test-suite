@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"ptr\" which can be null",
+  "positive": true,
+  "line": 13,
+  "pos": 14
+}

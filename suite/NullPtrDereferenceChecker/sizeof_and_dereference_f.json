@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"ppChar\" which can be null",
+  "positive": true,
+  "line": 36,
+  "pos": 5
+}

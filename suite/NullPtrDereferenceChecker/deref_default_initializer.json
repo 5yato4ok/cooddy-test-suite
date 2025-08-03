@@ -1,0 +1,7 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"foo.myPtr\" which can be null",
+  "line": 13,
+  "pos": 13,
+  "positive": true
+}

@@ -1,0 +1,19 @@
+{
+  "description": "Dereferencing of \"s\" which can be null",
+  "kind": "NULL.DEREF",
+  "problems": [
+    {
+      "line": 17,
+      "pos": 16
+    },
+    {
+      "line": 26,
+      "pos": 16
+    },
+    {
+      "line": 51,
+      "pos": 16
+    }
+  ],
+  "positive": true
+}

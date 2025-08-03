@@ -1,0 +1,8 @@
+{
+  "kind": "NULL.DEREF",
+  "description": "Dereferencing of \"pch\" which can be null",
+  "positive": true,
+  "line": 12,
+  "pos": 19,
+  "sink_function": "strtod"
+}

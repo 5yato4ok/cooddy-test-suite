@@ -1,0 +1,7 @@
+{
+  "description": "Dereferencing of \"a[0]\" which can be null",
+  "kind": "NULL.DEREF",
+  "line": 4,
+  "pos": 9,
+  "positive": true
+}
